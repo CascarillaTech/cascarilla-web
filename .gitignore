@@ -39,3 +39,6 @@ replay_pid*
 !.env.example
 node_modules/
 
+
+# Material local de Un día con IA (non se sube)
+un-dia-con-ia/
