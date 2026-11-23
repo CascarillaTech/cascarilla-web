@@ -39,6 +39,3 @@ replay_pid*
 !.env.example
 node_modules/
 
-# Vídeos só para uso local (pendrive do evento), non se suben
-public/images/poster/generated/one-ai-day-marcos-muino-garcia/*.mp4
-public/images/poster/generated/one-ai-day-roberto-gonzalez-gonzalez/*.mp4
