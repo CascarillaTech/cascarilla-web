@@ -320,6 +320,7 @@ a:hover {
     font-weight: 600;
     font-size: 1.1rem;
     transition: color 0.3s ease;
+    white-space: nowrap; /* «Quen somos», «Faite socio/a»… nunca en dúas liñas */
 }
 
 .nav-menu a:hover {
@@ -336,6 +337,38 @@ a:hover {
 .nav-menu a.nav-cta:hover {
     background-color: var(--color-secondary);
     color: var(--color-white);
+}
+
+/* Zona socios: enlace á área privada (socios.cascarillatech.org), cun boneco */
+.nav-menu a.nav-members {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    border: 2px solid var(--color-primary);
+    color: var(--color-primary);
+    padding: calc(0.4em - 2px) 1em;
+    border-radius: 25px;
+}
+
+.nav-menu a.nav-members:hover {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.nav-members-icon {
+    flex-shrink: 0;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 .footer-legal-links {
@@ -385,15 +418,16 @@ a:hover {
 
 /* Entre o móbil e o escritorio ancho o menú en liña non cabe (cortábase
    «Dossier» e «Faite socio/a»): apertamos espazos e letra. */
-@media (min-width: 64rem) and (max-width: 80rem) {
+/* Ata 100rem: con «Zona socios» no menú non collen os espazos grandes */
+@media (min-width: 78rem) and (max-width: 100rem) {
     .nav-menu { gap: 1rem; }
     .header nav a { margin: 0 0.5rem; }
     .nav-menu a { font-size: 1rem; }
 }
 
-/* Menú colapsable (móbil e tablet): por debaixo de 64rem o menú en liña
-   non cabe nunha soa liña. */
-@media (max-width: 64rem) {
+/* Menú colapsable (móbil e tablet): por debaixo de 78rem o menú en liña
+   (con «Zona socios») non cabe nunha soa liña. */
+@media (max-width: 78rem) {
     /* Cabeceira máis compacta en móbil: menos padding e menos altura
        que en escritorio. --height-header cámbiase tamén aquí para que
        o menú despregable (.nav-menu, máis abaixo) siga aparecendo
@@ -450,6 +484,12 @@ a:hover {
     .nav-menu a.nav-cta {
         margin: 0.75rem 1.5rem;
         text-align: center;
+    }
+
+    .nav-menu a.nav-members {
+        display: flex;
+        justify-content: center;
+        margin: 0 1.5rem 0.75rem;
     }
 }
 
