@@ -2,7 +2,7 @@
 import { getEntry } from 'astro:content';
 import Layout from '../../layouts/LayoutBasic.astro';
 import '../../styles/event.css';
-import evento from '../../data/eventos/proximoseventos/one-ai-day.json';
+import evento from '../../data/eventos/eventospasados/one-ai-day.json';
 
 const org = await getEntry('org', 'info');
 const contactEmail = org?.data.email ?? 'asociacion@cascarillatech.org';
