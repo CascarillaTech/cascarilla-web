@@ -134,29 +134,6 @@ const sponsors = evento.sponsors ?? [];
         </section>
 
         <section class="event-section-block">
-            <h2>Entradas</h2>
-            <div class="tickets-box">
-                {evento.eventbriteUrl ? (
-                    <>
-                        <p class="ticket-price">Desde {evento.price.amount}{evento.price.currency}</p>
-                        <p class="ticket-price-note">{evento.price.note}</p>
-                        <a class="ticket-buy-btn" href={evento.eventbriteUrl} target="_blank" rel="noopener noreferrer">Merca a túa entrada</a>
-                        <p class="ticket-member-note">
-                            Os socios e socias de Cascarilla Tech teñen desconto.
-                            <a href="/membership">Faite socio/a</a> e
-                            <a href={`mailto:${contactEmail}`}>solicita o teu</a>.
-                        </p>
-                    </>
-                ) : (
-                    <>
-                        <p class="ticket-price">Entradas non dispoñibles de momento</p>
-                        <p class="ticket-price-note">{evento.price.note}</p>
-                    </>
-                )}
-            </div>
-        </section>
-
-        <section class="event-section-block">
             <h2>Código de conduta</h2>
             <p class="section-intro">
                 Queremos que a xornada sexa un espazo seguro e agradable para todas as persoas.
